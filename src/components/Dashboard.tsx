@@ -16,6 +16,7 @@ import {
   totalStars,
 } from '../progress';
 import { BrandMark, Icon } from './Icon';
+import { InstallButton } from './InstallButton';
 
 interface Props {
   learner: Learner;
@@ -132,6 +133,7 @@ export function Dashboard(props: Props): JSX.Element {
                 <Icon name="volume" size={20} />
               </Show>
             </button>
+            <InstallButton />
             <button class="btn btn-ghost btn-parent" onClick={() => props.onOpenParent('progress')}>
               <Icon name="chart" size={18} /> Grown-ups
             </button>

@@ -898,6 +898,138 @@ input {
   border-radius: 13px;
 }
 
+.install-pwa-btn {
+  color: var(--teal-dark);
+  border-color: #99f6e4;
+  background: #f0fdfa;
+}
+
+.install-pwa-btn:hover {
+  background: #ccfbf1;
+  border-color: #5eead4;
+}
+
+@media (max-width: 1180px) {
+  .install-pwa-label {
+    display: none;
+  }
+  .install-pwa-btn {
+    padding: 9px 11px;
+  }
+}
+
+/* iOS / iPadOS Add to Home Screen instructions */
+.modal-card.install-help-modal {
+  max-width: 560px;
+}
+
+.install-help-lead {
+  margin-bottom: 14px;
+}
+
+.install-help-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  background: #fffbeb;
+  border: 1.5px solid #fde68a;
+  color: #92400e;
+  padding: 10px 12px;
+  border-radius: 14px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 14px;
+}
+
+.install-help-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.install-help-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #f8fafc;
+  border: 1.5px solid var(--border-soft);
+  border-radius: 16px;
+  padding: 12px 14px;
+}
+
+.install-step-num {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: #14b8a6;
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.install-step-body p {
+  margin: 2px 0 0;
+  font-size: 0.93rem;
+  color: var(--ink-2);
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.install-icon-example {
+  margin-top: 9px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  border: 1.5px solid var(--border-soft);
+  border-radius: 12px;
+  padding: 9px 11px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.install-example-badge {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #eff6ff;
+  color: #2563eb;
+  border: 1.5px solid #bfdbfe;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.install-example-badge.neutral {
+  background: #f1f5f9;
+  color: #334155;
+  border-color: #e2e8f0;
+}
+
+.install-help-tip {
+  margin: 14px 0 0;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.install-help-footer {
+  margin-top: 16px;
+}
+
 .profile-chip {
   display: flex;
   align-items: center;
