@@ -8,11 +8,13 @@ Built with **SolidJS + TypeScript + Vite**. Scores and progress are stored **100
 
 ```bash
 npm install
-npm run dev        # start dev server at http://localhost:5173
+npm run dev        # start dev server at http://localhost:5175 (auto-picks next free port if busy)
 npm test           # run unit tests (curriculum generators + progress/mastery/storage)
 npm run build      # typecheck + production build into dist/
-npm run preview    # serve the production build locally
+npm run preview    # serve the production build locally (http://localhost:4173, auto-fallback)
 ```
+
+> **Ports & LAN access:** stxedu defaults to port **5175** (not Vite's crowded 5173) with `strictPort: false`, so if 5175 is busy it automatically moves to 5176, 5177, etc. — always open the exact `Local:` URL printed in the terminal. By default it binds to `localhost` so other apps using IPv4/IPv6 loopback (like another Vite project on 5173) can't hijack the URL. To test on your phone over Wi-Fi, run `npm run dev -- --host`.
 
 > If `npm install` skips postinstall scripts (npm allowScripts policy) and `vite` complains about `esbuild`, run `node node_modules/esbuild/install.js` once.
 
