@@ -12,6 +12,8 @@ import {
   topicMastery,
 } from '../progress';
 import { Icon } from './Icon';
+import { InstallButton } from './InstallButton';
+import { isStandalone } from '../install';
 
 type Tab = 'progress' | 'settings' | 'profiles';
 
@@ -296,6 +298,20 @@ export function ParentModal(props: Props): JSX.Element {
                   </For>
                 </div>
               </div>
+
+              <Show when={!isStandalone()}>
+                <div class="setting-block">
+                  <strong>Install stxmath on this device</strong>
+                  <p class="muted-sm">
+                    Add stxmath to your Home Screen or desktop and keep practicing offline — no app
+                    store needed. On an iPad or iPhone you'll get step-by-step Add to Home Screen
+                    instructions.
+                  </p>
+                  <div class="install-setting-actions">
+                    <InstallButton class="btn btn-outline install-settings-btn" />
+                  </div>
+                </div>
+              </Show>
 
               <div class="local-data-card">
                 <div class="local-data-head">

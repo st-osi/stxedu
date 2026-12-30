@@ -1,7 +1,9 @@
 import { createSignal, For, JSX, Show } from 'solid-js';
 import type { Grade, Learner } from '../types';
 import { AVATARS, avatarBg } from '../progress';
+import { isStandalone } from '../install';
 import { BrandMark, Icon } from './Icon';
+import { InstallButton } from './InstallButton';
 
 interface Props {
   mode: 'welcome' | 'switch';
@@ -104,6 +106,11 @@ export function Onboarding(props: Props): JSX.Element {
         </section>
 
         <section class="onboarding-panel">
+          <Show when={!isStandalone()}>
+            <div class="onboarding-tools">
+              <InstallButton />
+            </div>
+          </Show>
           <Show
             when={showForm()}
             fallback={

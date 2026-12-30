@@ -910,12 +910,22 @@ input {
 }
 
 @media (max-width: 1180px) {
-  .install-pwa-label {
+  .topbar-right .install-pwa-label {
     display: none;
   }
-  .install-pwa-btn {
+  .topbar-right .install-pwa-btn {
     padding: 9px 11px;
   }
+}
+
+.onboarding-tools {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.install-setting-actions {
+  margin-top: 10px;
 }
 
 /* iOS / iPadOS Add to Home Screen instructions */
